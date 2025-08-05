@@ -7,7 +7,7 @@ tool mvdan.cc/gofumpt
 tool github.com/swaggo/swag/cmd/swag
 
 require (
-	github.com/gofiber/fiber/v2 v2.52.6
+	github.com/gofiber/fiber/v2 v2.52.9
 	github.com/gofiber/swagger v1.1.1
 	github.com/google/generative-ai-go v0.19.0
 	github.com/rs/zerolog v1.33.0
